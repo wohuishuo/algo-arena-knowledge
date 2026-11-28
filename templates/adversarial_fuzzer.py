@@ -15,6 +15,7 @@ def differential_fuzz(gen_instance_fn, oracle_fn, candidate_fn, shrink_fn=None, 
                 for smaller in shrink_fn(inst):
                     if candidate_fn(smaller) != oracle_fn(smaller):
                         counterexample = smaller
+                        break
             return {
                 "failed_at_trial": idx,
                 "counterexample": counterexample,
