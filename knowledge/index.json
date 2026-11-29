@@ -98,6 +98,33 @@
       "metric": "large_instance_1: 17,107 feasible=True in 11.625s (+932 over 16,175 v3 = 98.38% of 17,388 ref; peak 17,216 = 99.01%); tiny_instance: 287/287 feasible=True in 0.094s",
       "path": "knowledge/cards/80babd5d47b5.md",
       "updated_at": "2026-11-29T16:21:53"
+    },
+    {
+      "id": "36a9adff4813",
+      "title": "Edge M144+ Persistent Single-Socket CDP Hub Architecture",
+      "category": "infrastructure",
+      "pitfall": false,
+      "metric": "Zero popups; 100% reuse of authenticated tabs",
+      "path": "knowledge/cards/36a9adff4813.md",
+      "updated_at": "2026-11-30T01:04:15"
+    },
+    {
+      "id": "92fb1df3bede",
+      "title": "UCup UC26WC1 Live #426 -> #102 (2,317,377) Breakthrough & High-SNR Saturation Pitfall",
+      "category": "ldpc-qaia",
+      "pitfall": false,
+      "metric": "Live +496,954 pts (#426 -> #102)",
+      "path": "knowledge/cards/92fb1df3bede.md",
+      "updated_at": "2026-11-30T01:04:15"
+    },
+    {
+      "id": "ebb583fdc8a7",
+      "title": "Multi-Agent Chief Architect -> Worker Fleet Governance & Anti-Busywork Protocol",
+      "category": "orchestration",
+      "pitfall": false,
+      "metric": "15/15 integrity checks ok; idle fleet re-activated",
+      "path": "knowledge/cards/ebb583fdc8a7.md",
+      "updated_at": "2026-11-30T01:04:15"
     }
   ]
 }
