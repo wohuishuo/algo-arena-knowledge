@@ -35,6 +35,15 @@
       "metric": "100% queue drain on 14-core host",
       "path": "knowledge/cards/cf63882018f5.md",
       "updated_at": "2026-11-29T14:21:35"
+    },
+    {
+      "id": "ca8b07a789c0",
+      "title": "UCup LDPC/QAIA: Gauss-Seidel Coordinate Sweep + Dynamic Check Weighting Breaks Sync LQA Plateau",
+      "category": "sparse-linear",
+      "pitfall": false,
+      "metric": "96,466 / 4,471,200 info errors (-10.55% vs 107,846); log10 +15.1531; max 6.72s/case",
+      "path": "knowledge/cards/ca8b07a789c0.md",
+      "updated_at": "2026-11-29T15:11:29"
     }
   ]
 }
