@@ -197,6 +197,15 @@
       "metric": "UCup 2,325,621 (#93); Zindi AMD 0.739580616",
       "path": "knowledge/cards/83a793555866.md",
       "updated_at": "2026-11-30T03:52:15"
+    },
+    {
+      "id": "56eefcca9dbc",
+      "title": "FrontierOR Wave 6 Audit: Keep Barnhart 4951, Reject 14589 Nagy Subprocess",
+      "category": "frontieror",
+      "pitfall": false,
+      "metric": "barnhart2000=4951.0; WSDM splade_v2 MRR=0.9311 nDCG=0.9480 0.52ms; C:=4.70 GiB",
+      "path": "knowledge/cards/56eefcca9dbc.md",
+      "updated_at": "2026-11-30T04:06:36"
     }
   ]
 }
