@@ -44,6 +44,15 @@
       "metric": "96,466 / 4,471,200 info errors (-10.55% vs 107,846); log10 +15.1531; max 6.72s/case",
       "path": "knowledge/cards/ca8b07a789c0.md",
       "updated_at": "2026-11-29T15:11:29"
+    },
+    {
+      "id": "72b517a3421a",
+      "title": "UCup LDPC/QAIA: 100%-Parallel Synchronous Dynamic-Weighted + Spin-Reshaped LQA",
+      "category": "sparse-linear",
+      "pitfall": false,
+      "metric": "102,722 / 4,471,200 info errors (-4.75% vs 107,846); log10 +5.9079; max 1.82s/case",
+      "path": "knowledge/cards/72b517a3421a.md",
+      "updated_at": "2026-11-29T15:23:37"
     }
   ]
 }
