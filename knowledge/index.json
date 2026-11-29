@@ -215,6 +215,33 @@
       "metric": "C:=2.64 GiB alert; FrontierOR #43 (1.0141); UCup #93 (2,325,621); Zindi 0.73958",
       "path": "knowledge/cards/52a92d8b58d9.md",
       "updated_at": "2026-11-30T04:24:34"
+    },
+    {
+      "id": "2b48f515918f",
+      "title": "Zindi AMD Vision v2 Live 0.75651 (#112) & Tabular 0.73089 Ceiling",
+      "category": "zindi-amd",
+      "pitfall": false,
+      "metric": "0.756514835 (#112)",
+      "path": "knowledge/cards/2b48f515918f.md",
+      "updated_at": "2026-11-30T04:54:28"
+    },
+    {
+      "id": "44648981e441",
+      "title": "FrontierOR Wave 8 Hybrid Queued (4278335e) & cycles2 Worker Crash Pitfall",
+      "category": "frontieror",
+      "pitfall": true,
+      "metric": "nagy2015 large_1=13162",
+      "path": "knowledge/cards/44648981e441.md",
+      "updated_at": "2026-11-30T04:54:28"
+    },
+    {
+      "id": "29018ba211fd",
+      "title": "Iteration 7 UCup Lean4 Purge, Wave 12 English Directives & Disk 2.42 GiB",
+      "category": "operations",
+      "pitfall": true,
+      "metric": "C: free 2.42 GiB",
+      "path": "knowledge/cards/29018ba211fd.md",
+      "updated_at": "2026-11-30T04:54:28"
     }
   ]
 }
