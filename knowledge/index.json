@@ -287,6 +287,24 @@
       "metric": "FrontierOR 13056 / C: 6.05 GiB",
       "path": "knowledge/cards/a36c94136d4e.md",
       "updated_at": "2026-11-30T05:45:18"
+    },
+    {
+      "id": "0a81538e9f22",
+      "title": "Zindi AMD v6 Identical 0.76934 (#109) & FrontierOR six-public-promoted",
+      "category": "zindi-amd",
+      "pitfall": false,
+      "metric": "0.769340472 / nagy 13056",
+      "path": "knowledge/cards/0a81538e9f22.md",
+      "updated_at": "2026-11-30T06:05:39"
+    },
+    {
+      "id": "00b0c2f28450",
+      "title": "UCup 01a2223e SharedReadout Lean4 + v1 644.89 Drift Caught in Wave 15",
+      "category": "ucup",
+      "pitfall": true,
+      "metric": "live #93 = 2,325,621",
+      "path": "knowledge/cards/00b0c2f28450.md",
+      "updated_at": "2026-11-30T06:05:39"
     }
   ]
 }
