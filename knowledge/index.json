@@ -125,6 +125,33 @@
       "metric": "15/15 integrity checks ok; idle fleet re-activated",
       "path": "knowledge/cards/ebb583fdc8a7.md",
       "updated_at": "2026-11-30T01:04:15"
+    },
+    {
+      "id": "cf7926d0366e",
+      "title": "UCup LDPC-QAIA breakthrough-v8: graph-adaptive cycle beta and soft-marginal consensus",
+      "category": "ucup-ldpc-qaia",
+      "pitfall": false,
+      "metric": "12-case public total 2,634,274 -> 2,667,657 (+33,383); Case 01 +19,382; Case 04 +15,661; runtime 31.9s -> 19.6s",
+      "path": "knowledge/cards/cf7926d0366e.md",
+      "updated_at": "2026-11-30T02:37:33"
+    },
+    {
+      "id": "0a96d3f0f476",
+      "title": "FrontierOR live API submission and shared Edge CDP Hub workflow",
+      "category": "frontieror-automation",
+      "pitfall": false,
+      "metric": "HTTP 201 live submission (17/17 instances, python-3.12); CJK TUI & queue_tui updated",
+      "path": "knowledge/cards/0a96d3f0f476.md",
+      "updated_at": "2026-11-30T02:37:33"
+    },
+    {
+      "id": "8af2d3fc099f",
+      "title": "WSDM cup wave5 optimization and multi-agent English orchestration",
+      "category": "orchestration-lessons",
+      "pitfall": false,
+      "metric": "Build 494 recovered latency 20.96ms -> 0.323ms (MRR 0.899, NDCG 0.922); 11/11 Codex chats woken simultaneously",
+      "path": "knowledge/cards/8af2d3fc099f.md",
+      "updated_at": "2026-11-30T02:37:34"
     }
   ]
 }
