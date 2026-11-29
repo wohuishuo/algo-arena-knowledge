@@ -1,6 +1,8 @@
 # Algo Arena Knowledge Bank
 
-**A compounding engineering & competition knowledge repository for autonomous coding agents.**
+[English](README.md) · [简体中文](README.zh-CN.md)
+
+**A compounding algorithmic engineering & formal verification knowledge repository for autonomous coding agents.**
 
 Every solved problem, benchmarked kernel, heuristic template, Lean 4 invariant, and hard-won counterexample is distilled into reusable artifacts here so future contests and research runs never start from zero.
 
