@@ -1,0 +1,40 @@
+{
+  "cards": [
+    {
+      "id": "0ca895ec2a87",
+      "title": "Multi-panel held-out validation prevents single-seed overfitting",
+      "category": "iterative-decoding",
+      "pitfall": false,
+      "metric": "multi-panel error reduction & zero regression",
+      "path": "knowledge/cards/0ca895ec2a87.md",
+      "updated_at": "2026-11-29T14:21:35"
+    },
+    {
+      "id": "953112f72118",
+      "title": "Streaming tabular export cuts peak traced memory by 85.7%",
+      "category": "performance",
+      "pitfall": false,
+      "metric": "-85.73% peak memory on 4096 rows",
+      "path": "knowledge/cards/953112f72118.md",
+      "updated_at": "2026-11-29T14:21:35"
+    },
+    {
+      "id": "305ad5785e11",
+      "title": "One-shot vs multi-submit pre-submission quality gate",
+      "category": "contest-ops",
+      "pitfall": false,
+      "metric": "zero wasted one-shot slots",
+      "path": "knowledge/cards/305ad5785e11.md",
+      "updated_at": "2026-11-29T14:21:35"
+    },
+    {
+      "id": "cf63882018f5",
+      "title": "Per-core idle-fraction build scheduling eliminates FIFO deadlock",
+      "category": "systems",
+      "pitfall": false,
+      "metric": "100% queue drain on 14-core host",
+      "path": "knowledge/cards/cf63882018f5.md",
+      "updated_at": "2026-11-29T14:21:35"
+    }
+  ]
+}
