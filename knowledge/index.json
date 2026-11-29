@@ -332,6 +332,15 @@
       "metric": "v9 36-case 30,105 info err",
       "path": "knowledge/cards/49cb99f6fa79.md",
       "updated_at": "2026-11-30T06:59:56"
+    },
+    {
+      "id": "ada0df4982fa",
+      "title": "Zindi AMD v8 Live 0.77282 (All 9 RMSEs Improved) & UCup v10 Live 2,325,652",
+      "category": "live-submissions",
+      "pitfall": false,
+      "metric": "Zindi 0.77282 / UCup 2,325,652",
+      "path": "knowledge/cards/ada0df4982fa.md",
+      "updated_at": "2026-11-30T07:11:58"
     }
   ]
 }
