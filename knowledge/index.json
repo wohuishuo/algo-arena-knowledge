@@ -314,6 +314,24 @@
       "metric": "Codex 100.0% used / C: 6.41 GiB",
       "path": "knowledge/cards/dcc519555e0a.md",
       "updated_at": "2026-11-30T06:24:03"
+    },
+    {
+      "id": "6599433a4024",
+      "title": "Zindi AMD Vision v7 Live 0.77224 (5-Frame Multi-Person, +690 Recovered)",
+      "category": "zindi-amd",
+      "pitfall": false,
+      "metric": "0.772239334",
+      "path": "knowledge/cards/6599433a4024.md",
+      "updated_at": "2026-11-30T06:59:56"
+    },
+    {
+      "id": "49cb99f6fa79",
+      "title": "UCup H=[P|I_m] LDGM Structure & v9 Self-Correction Ablation",
+      "category": "ucup",
+      "pitfall": true,
+      "metric": "v9 36-case 30,105 info err",
+      "path": "knowledge/cards/49cb99f6fa79.md",
+      "updated_at": "2026-11-30T06:59:56"
     }
   ]
 }
