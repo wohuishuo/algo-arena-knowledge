@@ -260,6 +260,24 @@
       "metric": "C: ~2.5 GiB",
       "path": "knowledge/cards/730a49ca8549.md",
       "updated_at": "2026-11-30T05:07:04"
+    },
+    {
+      "id": "51b13886fa4f",
+      "title": "Zindi AMD Vision v5 Live 0.76934 (+0.02976 vs Grouped)",
+      "category": "zindi-amd",
+      "pitfall": false,
+      "metric": "0.769340472",
+      "path": "knowledge/cards/51b13886fa4f.md",
+      "updated_at": "2026-11-30T05:27:17"
+    },
+    {
+      "id": "eafb391e141b",
+      "title": "EMERGENCY C: 0.58 GiB Root Cause — Codex thread_history_1.sqlite (7.90 GB)",
+      "category": "operations",
+      "pitfall": true,
+      "metric": "C: 0.58 GiB / 7.90 GB sqlite",
+      "path": "knowledge/cards/eafb391e141b.md",
+      "updated_at": "2026-11-30T05:27:18"
     }
   ]
 }
