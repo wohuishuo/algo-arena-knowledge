@@ -53,6 +53,51 @@
       "metric": "102,722 / 4,471,200 info errors (-4.75% vs 107,846); log10 +5.9079; max 1.82s/case",
       "path": "knowledge/cards/72b517a3421a.md",
       "updated_at": "2026-11-29T15:23:37"
+    },
+    {
+      "id": "2880d36f1a50",
+      "title": "UCup UC26WC1 Joint 16-QAM 2-Body Ising + Parallel Higher-Order Bethe-NMFA QAIA (v3)",
+      "category": "ldpc-qaia",
+      "pitfall": false,
+      "metric": "31,355 info errors (-67.5% vs v1 96,466; -70.9% vs incumbent 107,846), log10_score_sum=851.1769 (+210.35), max 14.76s/case, 7/7 deterministic",
+      "path": "knowledge/cards/2880d36f1a50.md",
+      "updated_at": "2026-11-29T16:02:00"
+    },
+    {
+      "id": "c669312dea45",
+      "title": "UCup UC26WC1 Zero-Leakage Synthetic Deep Unfolding Cavity Momentum & Damping (v4)",
+      "category": "ldpc-qaia",
+      "pitfall": false,
+      "metric": "31,864 info errors, log10_score_sum=849.8799, max 11.53s/case",
+      "path": "knowledge/cards/c669312dea45.md",
+      "updated_at": "2026-11-29T16:02:00"
+    },
+    {
+      "id": "bfed54263d30",
+      "title": "AtomGit Ascend A3 Multi-Profile vLLM-Ascend Server + HTTP Keep-Alive Forwarding Kit",
+      "category": "inference-serving",
+      "pitfall": false,
+      "metric": "local verify_local.py PASS (seq_fresh_p50=1.69ms -> seq_keepalive_p50=0.35ms, 1795.8 rps, 4/4 bounded tests OK)",
+      "path": "knowledge/cards/bfed54263d30.md",
+      "updated_at": "2026-11-29T16:02:00"
+    },
+    {
+      "id": "8ab8bb8eaf8c",
+      "title": "Hanzo Python SDK #55 Streaming, Models/Account/Balance API Drift Fix & Transport Suite",
+      "category": "bounty-pr",
+      "pitfall": false,
+      "metric": "150 passed (2 deselected @integration) in 25.31s, 8/8 examples AST gate PASS, ruff check PASS, live api.hanzo.ai 552 models & base=ok PASS",
+      "path": "knowledge/cards/8ab8bb8eaf8c.md",
+      "updated_at": "2026-11-29T16:19:04"
+    },
+    {
+      "id": "80babd5d47b5",
+      "title": "FrontierOR Fischetti1998 Lagrangian Beam + Posa-Rotation RTR Orienteering Solver (v4)",
+      "category": "combinatorial-or",
+      "pitfall": false,
+      "metric": "large_instance_1: 17,107 feasible=True in 11.625s (+932 over 16,175 v3 = 98.38% of 17,388 ref; peak 17,216 = 99.01%); tiny_instance: 287/287 feasible=True in 0.094s",
+      "path": "knowledge/cards/80babd5d47b5.md",
+      "updated_at": "2026-11-29T16:21:53"
     }
   ]
 }
