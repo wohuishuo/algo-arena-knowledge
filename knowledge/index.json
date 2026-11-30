@@ -386,6 +386,69 @@
       "metric": "frontieror_live=1.0170 (#38/140, id=087253d4-a11d-4622-a9cc-0cb6fcb4e594)",
       "path": "knowledge/cards/fece8b62d038.md",
       "updated_at": "2026-11-30T13:14:04"
+    },
+    {
+      "id": "d5c31d3e590b",
+      "title": "Zindi AMD Physical AI v11-v17 Multi-View + KKT MSE Simplex",
+      "category": "zindi-physical-ai",
+      "pitfall": false,
+      "metric": "0.786703107 (#97, bs9E9Dm7)",
+      "path": "knowledge/cards/d5c31d3e590b.md",
+      "updated_at": "2026-11-30T16:26:08"
+    },
+    {
+      "id": "9014efbc59cc",
+      "title": "FrontierOR wave12 nagy2015 Multistop Request-ALNS + Gap Analysis",
+      "category": "frontieror",
+      "pitfall": false,
+      "metric": "1.0193433704 (#36/141, nagy2015=1.0840)",
+      "path": "knowledge/cards/9014efbc59cc.md",
+      "updated_at": "2026-11-30T16:26:08"
+    },
+    {
+      "id": "227a34cda318",
+      "title": "FrontierOR wave11 large_instance_2 Exited Code 1 Postmortem",
+      "category": "frontieror",
+      "pitfall": true,
+      "metric": "0.926489 -> fixed in wave12 (1.01934)",
+      "path": "knowledge/cards/227a34cda318.md",
+      "updated_at": "2026-11-30T16:26:08"
+    },
+    {
+      "id": "3ad120961e18",
+      "title": "Ascend Qwen3.6-35B-A3B-w8a8 A3 v1 Private Submission Pipeline",
+      "category": "ascend-npu",
+      "pitfall": false,
+      "metric": "Submitted 2026-11-30 15:26:15 (queued)",
+      "path": "knowledge/cards/3ad120961e18.md",
+      "updated_at": "2026-11-30T16:26:09"
+    },
+    {
+      "id": "db927730b137",
+      "title": "Zhihu S3 KStation $800 Credit & Portal Auth Rules",
+      "category": "hackathons-ops",
+      "pitfall": false,
+      "metric": "KStation $800 claimed",
+      "path": "knowledge/cards/db927730b137.md",
+      "updated_at": "2026-11-30T16:26:09"
+    },
+    {
+      "id": "56b581c8ea60",
+      "title": "UCup UC26WC1 Pure O(N+M) DU-QAIA v12 Compliance + 55.1% Error Reduction",
+      "category": "ucup-qaia",
+      "pitfall": false,
+      "metric": "48,370 errors / 768.68 sum-score vs pure-LQA 107,846 / 625.68",
+      "path": "knowledge/cards/56b581c8ea60.md",
+      "updated_at": "2026-11-30T16:30:27"
+    },
+    {
+      "id": "f423ad723498",
+      "title": "UCup UC26WC1 v11 O(E) Bethe-NMFA Audit Warning vs Strict QAIA Rules",
+      "category": "ucup-qaia",
+      "pitfall": true,
+      "metric": "30,033 errors (v11 live 2,325,948 #96, compliance risk)",
+      "path": "knowledge/cards/f423ad723498.md",
+      "updated_at": "2026-11-30T16:30:27"
     }
   ]
 }
