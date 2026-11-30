@@ -377,6 +377,15 @@
       "metric": "frontieror_submission=087253d4-a11d-4622-a9cc-0cb6fcb4e594 (HTTP 201, pending ~9m)",
       "path": "knowledge/cards/7e912523a99d.md",
       "updated_at": "2026-11-30T13:02:48"
+    },
+    {
+      "id": "fece8b62d038",
+      "title": "FrontierOR wave7-six NEW PB 1.0170 (#38 / 140) via routing.incumbent warm-start guard",
+      "category": "frontieror",
+      "pitfall": false,
+      "metric": "frontieror_live=1.0170 (#38/140, id=087253d4-a11d-4622-a9cc-0cb6fcb4e594)",
+      "path": "knowledge/cards/fece8b62d038.md",
+      "updated_at": "2026-11-30T13:14:04"
     }
   ]
 }
