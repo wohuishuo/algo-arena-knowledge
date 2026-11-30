@@ -368,6 +368,15 @@
       "metric": "frontieror_reset=00:00_EST (13:00_BJT); zindi_daily=0/10 (total=9/200, best=0.773515192)",
       "path": "knowledge/cards/85f404a02a03.md",
       "updated_at": "2026-11-30T08:03:44"
+    },
+    {
+      "id": "7e912523a99d",
+      "title": "FrontierOR wave7-six submitted LIVE right after 00:00 EST reset (HTTP 201)",
+      "category": "frontieror",
+      "pitfall": false,
+      "metric": "frontieror_submission=087253d4-a11d-4622-a9cc-0cb6fcb4e594 (HTTP 201, pending ~9m)",
+      "path": "knowledge/cards/7e912523a99d.md",
+      "updated_at": "2026-11-30T13:02:48"
     }
   ]
 }
